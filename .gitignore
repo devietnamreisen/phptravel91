@@ -1,0 +1,31 @@
+app/logs/*
+admin/cache/*
+.idea
+.vscode
+.git
+app/cache/*
+cache/**
+**/.DS_Store
+db/*
+composer.lock
+app.json
+
+# Secrets files (PHPTravels nulled)
+admin/up.php
+admin/update.php_
+admin/update_download.php
+admin/update_credentials.php
+api/routes/creds.php
+install/database.sql  # Nếu chứa token, hoặc rename thành database_clean.sql
+
+# Config nhạy cảm
+application/config/config.php
+application/config/database.php
+.env
+
+# File lớn/temp
+uploads/
+application/cache/
+tmp/
+*.log
+vendor/
